@@ -1185,10 +1185,10 @@ Faisalabad,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,227.6574096679
 Faisalabad,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,215.9476776123047,Very Unhealthy,pearls-aqi-xgboost,champion-48h,245.0,Very Unhealthy,29.052322387695312,True,0.0,True,2026-12-19 22:00:00+00:00
 Faisalabad,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,222.77984619140625,Very Unhealthy,pearls-aqi-xgboost,champion-72h,245.0,Very Unhealthy,22.22015380859375,True,0.0,True,2026-12-19 22:00:00+00:00
 Faisalabad,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,251.3730926513672,Very Unhealthy,pearls-aqi-xgboost,champion-24h,246.0,Very Unhealthy,5.373092651367188,True,0.0,True,2026-12-19 22:00:00+00:00
-Faisalabad,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,226.1666412353516,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Faisalabad,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,250.30172729492188,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Faisalabad,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,247.1572265625,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Faisalabad,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,221.97216796875,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Faisalabad,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,226.1666412353516,Very Unhealthy,pearls-aqi-xgboost,champion-48h,237.0,Very Unhealthy,10.833358764648407,True,0.0,True,2026-12-20 06:00:00+00:00
+Faisalabad,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,250.30172729492188,Very Unhealthy,pearls-aqi-xgboost,champion-24h,229.0,Very Unhealthy,21.301727294921875,True,0.0,True,2026-12-20 06:00:00+00:00
+Faisalabad,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,247.1572265625,Very Unhealthy,pearls-aqi-xgboost,champion-72h,229.0,Very Unhealthy,18.1572265625,True,0.0,True,2026-12-20 06:00:00+00:00
+Faisalabad,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,221.97216796875,Very Unhealthy,pearls-aqi-xgboost,champion-48h,225.0,Very Unhealthy,3.02783203125,True,0.0,True,2026-12-20 06:00:00+00:00
 Faisalabad,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,243.1012420654297,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,225.2864532470703,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Faisalabad,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,233.79519653320312,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -1200,6 +1200,7 @@ Faisalabad,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,232.7048339843
 Faisalabad,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,221.64724731445312,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Faisalabad,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,213.4795684814453,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,232.6175079345703,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Faisalabad,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,253.93359375,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Faisalabad,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,219.3495635986328,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,229.078842163086,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,228.1080780029297,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -1208,9 +1209,11 @@ Faisalabad,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,218.5959930419
 Faisalabad,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,219.74351501464844,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Faisalabad,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,217.3180084228516,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,237.36978149414065,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Faisalabad,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,240.92379760742188,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Faisalabad,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,238.5428466796875,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,240.3853454589844,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Faisalabad,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,229.343017578125,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Faisalabad,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,242.5720367431641,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,150.66500854492188,Unhealthy,pearls-aqi-xgboost,champion-24h,102.0,Unhealthy for Sensitive Groups,48.66500854492188,False,1.0,True,2026-08-31 09:00:00+00:00
 Islamabad,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,141.5136260986328,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,102.0,Unhealthy for Sensitive Groups,39.51362609863281,True,0.0,True,2026-08-31 09:00:00+00:00
 Islamabad,2026-08-30 18:00:00+00:00,2026-08-31 18:00:00+00:00,24,135.70347595214844,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,112.0,Unhealthy for Sensitive Groups,23.70347595214844,True,0.0,True,2026-08-31 18:00:00+00:00
@@ -2421,10 +2424,10 @@ Islamabad,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,171.52256774902
 Islamabad,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,152.15283203125,Unhealthy,pearls-aqi-xgboost,champion-48h,161.0,Unhealthy,8.84716796875,True,0.0,True,2026-12-19 22:00:00+00:00
 Islamabad,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,155.9910125732422,Unhealthy,pearls-aqi-xgboost,champion-72h,161.0,Unhealthy,5.0089874267578125,True,0.0,True,2026-12-19 22:00:00+00:00
 Islamabad,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,180.08302307128906,Unhealthy,pearls-aqi-xgboost,champion-24h,161.0,Unhealthy,19.083023071289062,True,0.0,True,2026-12-19 22:00:00+00:00
-Islamabad,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,163.50938415527344,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Islamabad,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,184.31256103515625,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Islamabad,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,161.867431640625,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Islamabad,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,157.28993225097656,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Islamabad,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,163.50938415527344,Unhealthy,pearls-aqi-xgboost,champion-48h,160.0,Unhealthy,3.509384155273437,True,0.0,True,2026-12-20 06:00:00+00:00
+Islamabad,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,184.31256103515625,Unhealthy,pearls-aqi-xgboost,champion-24h,157.0,Unhealthy,27.31256103515625,True,0.0,True,2026-12-20 06:00:00+00:00
+Islamabad,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,161.867431640625,Unhealthy,pearls-aqi-xgboost,champion-72h,157.0,Unhealthy,4.867431640625,True,0.0,True,2026-12-20 06:00:00+00:00
+Islamabad,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,157.28993225097656,Unhealthy,pearls-aqi-xgboost,champion-48h,160.0,Unhealthy,2.710067749023437,True,0.0,True,2026-12-20 06:00:00+00:00
 Islamabad,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,145.3391876220703,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,154.59735107421875,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Islamabad,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,170.7082977294922,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -2436,6 +2439,7 @@ Islamabad,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,171.70210266113
 Islamabad,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,166.55850219726562,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Islamabad,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,160.71881103515625,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,167.9337615966797,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Islamabad,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,178.37657165527344,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Islamabad,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,148.47630310058594,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,150.82398986816406,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,159.63796997070312,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -2444,9 +2448,11 @@ Islamabad,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,155.52893066406
 Islamabad,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,161.47914123535156,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Islamabad,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,158.81471252441406,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,162.08738708496094,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Islamabad,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,160.24468994140625,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Islamabad,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,156.25701904296875,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,157.36436462402344,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Islamabad,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,160.71766662597656,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Islamabad,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,157.4500274658203,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,69.11041259765625,Moderate,pearls-aqi-xgboost,champion-24h,60.0,Moderate,9.11041259765625,True,0.0,True,2026-08-31 09:00:00+00:00
 Karachi,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,65.24272155761719,Moderate,pearls-aqi-xgboost,champion-24h,60.0,Moderate,5.242721557617188,True,0.0,True,2026-08-31 09:00:00+00:00
 Karachi,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,71.48988342285156,Moderate,pearls-aqi-xgboost,champion-48h,62.0,Moderate,9.489883422851562,True,0.0,True,2026-09-01 09:00:00+00:00
@@ -3648,10 +3654,10 @@ Karachi,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,168.8517608642578
 Karachi,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,125.12733459472656,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,163.0,Unhealthy,37.87266540527344,False,1.0,True,2026-12-19 22:00:00+00:00
 Karachi,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,95.24381256103516,Moderate,pearls-aqi-xgboost,champion-72h,163.0,Unhealthy,67.75618743896484,False,2.0,False,2026-12-19 22:00:00+00:00
 Karachi,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,168.97186279296875,Unhealthy,pearls-aqi-xgboost,champion-24h,163.0,Unhealthy,5.97186279296875,True,0.0,True,2026-12-19 22:00:00+00:00
-Karachi,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,140.41033935546875,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,,,,,,,
-Karachi,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,162.62637329101562,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Karachi,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,94.52793884277344,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
-Karachi,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,151.794189453125,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Karachi,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,140.41033935546875,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,163.0,Unhealthy,22.58966064453125,False,1.0,True,2026-12-20 06:00:00+00:00
+Karachi,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,162.62637329101562,Unhealthy,pearls-aqi-xgboost,champion-24h,163.0,Unhealthy,0.373626708984375,True,0.0,True,2026-12-20 06:00:00+00:00
+Karachi,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,94.52793884277344,Moderate,pearls-aqi-xgboost,champion-72h,163.0,Unhealthy,68.47206115722656,False,2.0,False,2026-12-20 06:00:00+00:00
+Karachi,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,151.794189453125,Unhealthy,pearls-aqi-xgboost,champion-48h,164.0,Unhealthy,12.205810546875,True,0.0,True,2026-12-20 06:00:00+00:00
 Karachi,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,115.75106811523438,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,146.85377502441406,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,,,,,,,
 Karachi,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,173.13294982910156,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -3663,6 +3669,7 @@ Karachi,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,165.2944793701172
 Karachi,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,147.58006286621094,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,,,,,,,
 Karachi,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,131.71424865722656,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,150.96417236328125,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Karachi,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,173.72862243652344,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Karachi,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,135.7117462158203,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,134.95130920410156,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,153.33055114746094,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -3671,9 +3678,11 @@ Karachi,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,131.2459716796875
 Karachi,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,148.96041870117188,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,,,,,,,
 Karachi,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,128.28582763671875,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,128.53179931640625,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
+Karachi,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,153.60948181152344,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Karachi,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,137.07705688476562,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,128.4087371826172,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Karachi,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,128.68893432617188,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
+Karachi,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,130.44183349609375,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,138.98817443847656,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,154.0,Unhealthy,15.011825561523438,False,1.0,True,2026-08-31 09:00:00+00:00
 Lahore,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,144.2523956298828,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,154.0,Unhealthy,9.747604370117188,False,1.0,True,2026-08-31 09:00:00+00:00
 Lahore,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,134.5907440185547,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,156.0,Unhealthy,21.409255981445312,False,1.0,True,2026-09-01 09:00:00+00:00
@@ -4863,10 +4872,10 @@ Lahore,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,211.12234497070312
 Lahore,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,194.71080017089844,Unhealthy,pearls-aqi-xgboost,champion-48h,195.0,Unhealthy,0.2891998291015625,True,0.0,True,2026-12-19 22:00:00+00:00
 Lahore,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,199.2707061767578,Unhealthy,pearls-aqi-xgboost,champion-72h,195.0,Unhealthy,4.2707061767578125,True,0.0,True,2026-12-19 22:00:00+00:00
 Lahore,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,228.44219970703125,Very Unhealthy,pearls-aqi-xgboost,champion-24h,196.0,Unhealthy,32.44219970703125,False,1.0,True,2026-12-19 22:00:00+00:00
-Lahore,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,195.9856109619141,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Lahore,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,243.38650512695312,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Lahore,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,206.735092163086,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Lahore,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,190.0112152099609,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Lahore,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,195.9856109619141,Unhealthy,pearls-aqi-xgboost,champion-48h,193.0,Unhealthy,2.985610961914091,True,0.0,True,2026-12-20 06:00:00+00:00
+Lahore,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,243.38650512695312,Very Unhealthy,pearls-aqi-xgboost,champion-24h,189.0,Unhealthy,54.386505126953125,False,1.0,True,2026-12-20 06:00:00+00:00
+Lahore,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,206.735092163086,Very Unhealthy,pearls-aqi-xgboost,champion-72h,189.0,Unhealthy,17.735092163085994,False,1.0,True,2026-12-20 06:00:00+00:00
+Lahore,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,190.0112152099609,Unhealthy,pearls-aqi-xgboost,champion-48h,193.0,Unhealthy,2.988784790039091,True,0.0,True,2026-12-20 06:00:00+00:00
 Lahore,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,213.27687072753903,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,202.1639404296875,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Lahore,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,256.9741516113281,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -4878,6 +4887,7 @@ Lahore,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,222.99508666992188
 Lahore,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,211.351806640625,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Lahore,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,204.06483459472656,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,226.3502349853516,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Lahore,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,229.35504150390625,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Lahore,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,198.852294921875,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,214.4310913085937,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,230.26779174804688,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -4886,9 +4896,11 @@ Lahore,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,205.4261016845703,
 Lahore,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,214.06187438964844,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Lahore,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,202.3264312744141,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,220.2123107910156,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Lahore,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,222.5563201904297,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Lahore,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,219.1202087402344,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,208.06204223632807,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Lahore,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,212.2478790283203,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Lahore,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,217.9442901611328,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,123.718994140625,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,102.0,Unhealthy for Sensitive Groups,21.718994140625,True,0.0,True,2026-09-01 10:00:00+00:00
 Multan,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,110.19911193847656,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,102.0,Unhealthy for Sensitive Groups,8.199111938476562,True,0.0,True,2026-09-01 10:00:00+00:00
 Multan,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,119.17679595947266,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,105.0,Unhealthy for Sensitive Groups,14.176795959472656,True,0.0,True,2026-09-01 10:00:00+00:00
@@ -6072,10 +6084,10 @@ Multan,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,229.93551635742188
 Multan,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,195.8367919921875,Unhealthy,pearls-aqi-xgboost,champion-48h,210.0,Very Unhealthy,14.1632080078125,False,1.0,True,2026-12-19 22:00:00+00:00
 Multan,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,192.8827972412109,Unhealthy,pearls-aqi-xgboost,champion-72h,210.0,Very Unhealthy,17.11720275878909,False,1.0,True,2026-12-19 22:00:00+00:00
 Multan,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,246.7359619140625,Very Unhealthy,pearls-aqi-xgboost,champion-24h,210.0,Very Unhealthy,36.7359619140625,True,0.0,True,2026-12-19 22:00:00+00:00
-Multan,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,193.46144104003903,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Multan,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,240.90457153320312,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Multan,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,191.9110717773437,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Multan,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,208.43072509765625,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Multan,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,193.46144104003903,Unhealthy,pearls-aqi-xgboost,champion-48h,209.0,Very Unhealthy,15.538558959960966,False,1.0,True,2026-12-20 06:00:00+00:00
+Multan,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,240.90457153320312,Very Unhealthy,pearls-aqi-xgboost,champion-24h,207.0,Very Unhealthy,33.904571533203125,True,0.0,True,2026-12-20 06:00:00+00:00
+Multan,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,191.9110717773437,Unhealthy,pearls-aqi-xgboost,champion-72h,207.0,Very Unhealthy,15.088928222656309,False,1.0,True,2026-12-20 06:00:00+00:00
+Multan,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,208.43072509765625,Very Unhealthy,pearls-aqi-xgboost,champion-48h,212.0,Very Unhealthy,3.56927490234375,True,0.0,True,2026-12-20 06:00:00+00:00
 Multan,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,197.67437744140625,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,205.30197143554688,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Multan,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,240.0079803466797,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -6087,6 +6099,7 @@ Multan,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,222.14962768554688
 Multan,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,211.7880859375,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Multan,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,201.56350708007807,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,218.130111694336,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Multan,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,230.2465057373047,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Multan,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,209.0033416748047,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,201.9128875732422,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,219.34669494628903,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -6095,9 +6108,11 @@ Multan,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,206.222396850586,V
 Multan,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,203.4884185791016,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Multan,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,209.5370178222656,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,216.9237518310547,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Multan,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,218.91510009765625,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Multan,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,206.34483337402344,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,205.0909118652344,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Multan,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,203.5487823486328,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Multan,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,214.03369140625,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,152.8502197265625,Unhealthy,pearls-aqi-xgboost,champion-24h,111.0,Unhealthy for Sensitive Groups,41.8502197265625,False,1.0,True,2026-08-31 09:00:00+00:00
 Peshawar,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,147.7302703857422,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,110.0,Unhealthy for Sensitive Groups,37.73027038574219,True,0.0,True,2026-08-31 09:00:00+00:00
 Peshawar,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,129.69915771484375,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,112.0,Unhealthy for Sensitive Groups,17.69915771484375,True,0.0,True,2026-09-01 10:00:00+00:00
@@ -7284,10 +7299,10 @@ Peshawar,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,167.268051147460
 Peshawar,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,155.93426513671875,Unhealthy,pearls-aqi-xgboost,champion-48h,161.0,Unhealthy,5.06573486328125,True,0.0,True,2026-12-19 22:00:00+00:00
 Peshawar,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,148.44190979003906,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,161.0,Unhealthy,12.558090209960938,False,1.0,True,2026-12-19 22:00:00+00:00
 Peshawar,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,180.78738403320312,Unhealthy,pearls-aqi-xgboost,champion-24h,162.0,Unhealthy,18.787384033203125,True,0.0,True,2026-12-19 22:00:00+00:00
-Peshawar,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,159.67955017089844,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Peshawar,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,179.42410278320312,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Peshawar,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,150.23629760742188,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
-Peshawar,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,152.50360107421875,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Peshawar,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,159.67955017089844,Unhealthy,pearls-aqi-xgboost,champion-48h,159.0,Unhealthy,0.6795501708984375,True,0.0,True,2026-12-20 06:00:00+00:00
+Peshawar,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,179.42410278320312,Unhealthy,pearls-aqi-xgboost,champion-24h,156.0,Unhealthy,23.424102783203125,True,0.0,True,2026-12-20 06:00:00+00:00
+Peshawar,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,150.23629760742188,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,156.0,Unhealthy,5.763702392578125,False,1.0,True,2026-12-20 06:00:00+00:00
+Peshawar,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,152.50360107421875,Unhealthy,pearls-aqi-xgboost,champion-48h,154.0,Unhealthy,1.49639892578125,True,0.0,True,2026-12-20 06:00:00+00:00
 Peshawar,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,148.5103759765625,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,149.23370361328125,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,,,,,,,
 Peshawar,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,173.58154296875,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -7299,6 +7314,7 @@ Peshawar,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,172.9609375,Unhe
 Peshawar,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,164.09214782714844,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Peshawar,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,152.14996337890625,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,167.5308837890625,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Peshawar,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,148.59478759765625,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,,,,,,,
 Peshawar,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,147.89352416992188,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,148.03582763671875,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,161.3529510498047,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -7307,9 +7323,11 @@ Peshawar,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,156.211563110351
 Peshawar,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,162.66123962402344,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Peshawar,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,160.19667053222656,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,166.12159729003906,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Peshawar,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,141.1209716796875,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,,,,,,,
 Peshawar,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,156.46475219726562,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,156.44235229492188,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Peshawar,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,159.19236755371094,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Peshawar,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,143.69161987304688,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,59.10427474975586,Moderate,pearls-aqi-xgboost,champion-24h,70.0,Moderate,10.89572525024414,True,0.0,True,2026-09-01 09:00:00+00:00
 Quetta,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,61.00667953491211,Moderate,pearls-aqi-xgboost,champion-24h,70.0,Moderate,8.99332046508789,True,0.0,True,2026-09-01 09:00:00+00:00
 Quetta,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,63.11992645263672,Moderate,pearls-aqi-xgboost,champion-48h,69.0,Moderate,5.880073547363281,True,0.0,True,2026-09-01 09:00:00+00:00
@@ -8496,10 +8514,10 @@ Quetta,2026-12-18 18:00:00+00:00,2026-12-19 18:00:00+00:00,24,75.79791259765625,
 Quetta,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,59.272762298583984,Moderate,pearls-aqi-xgboost,champion-48h,122.0,Unhealthy for Sensitive Groups,62.727237701416016,False,1.0,True,2026-12-19 22:00:00+00:00
 Quetta,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,55.60990905761719,Moderate,pearls-aqi-xgboost,champion-72h,122.0,Unhealthy for Sensitive Groups,66.39009094238281,False,1.0,True,2026-12-19 22:00:00+00:00
 Quetta,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,82.00743103027344,Moderate,pearls-aqi-xgboost,champion-24h,121.0,Unhealthy for Sensitive Groups,38.99256896972656,False,1.0,True,2026-12-19 22:00:00+00:00
-Quetta,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,56.29863357543945,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
-Quetta,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,105.74591064453124,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,,,,,,,
-Quetta,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,55.85389709472656,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
-Quetta,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,57.63276290893555,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
+Quetta,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,56.29863357543945,Moderate,pearls-aqi-xgboost,champion-48h,110.0,Unhealthy for Sensitive Groups,53.70136642456055,False,1.0,True,2026-12-20 06:00:00+00:00
+Quetta,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,105.74591064453124,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,102.0,Unhealthy for Sensitive Groups,3.745910644531236,True,0.0,True,2026-12-20 06:00:00+00:00
+Quetta,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,55.85389709472656,Moderate,pearls-aqi-xgboost,champion-72h,102.0,Unhealthy for Sensitive Groups,46.14610290527344,False,1.0,True,2026-12-20 06:00:00+00:00
+Quetta,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,57.63276290893555,Moderate,pearls-aqi-xgboost,champion-48h,90.0,Moderate,32.36723709106445,True,0.0,True,2026-12-20 06:00:00+00:00
 Quetta,2026-12-17 09:00:00+00:00,2026-12-20 09:00:00+00:00,72,60.84835052490234,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-18 13:00:00+00:00,2026-12-20 13:00:00+00:00,48,67.46062469482422,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
 Quetta,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,94.04837036132812,Moderate,pearls-aqi-xgboost,champion-24h,,,,,,,
@@ -8511,6 +8529,7 @@ Quetta,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,87.05267333984375,
 Quetta,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,75.83019256591797,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
 Quetta,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,53.30400848388672,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,87.18075561523438,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
+Quetta,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,72.47698974609375,Moderate,pearls-aqi-xgboost,champion-24h,,,,,,,
 Quetta,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,57.72034454345703,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-18 13:00:00+00:00,2026-12-21 13:00:00+00:00,72,61.535343170166016,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,94.9531478881836,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -8519,9 +8538,11 @@ Quetta,2026-12-18 18:00:00+00:00,2026-12-21 18:00:00+00:00,72,68.09647369384766,
 Quetta,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,72.82955932617188,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
 Quetta,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,68.53388214111328,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,79.86376190185547,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
+Quetta,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,63.609622955322266,Moderate,pearls-aqi-xgboost,champion-48h,,,,,,,
 Quetta,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,84.56734466552734,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,89.88008117675781,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Quetta,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,80.28446960449219,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
+Quetta,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,76.49769592285156,Moderate,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,90.74986267089844,Moderate,pearls-aqi-xgboost,champion-24h,73.0,Moderate,17.749862670898438,True,0.0,True,2026-09-01 10:00:00+00:00
 Rahim Yar Khan,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,85.87513732910156,Moderate,pearls-aqi-xgboost,champion-24h,72.0,Moderate,13.875137329101562,True,0.0,True,2026-09-01 10:00:00+00:00
 Rahim Yar Khan,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,106.9960708618164,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,70.0,Moderate,36.996070861816406,False,1.0,True,2026-09-01 10:00:00+00:00
@@ -9705,10 +9726,10 @@ Rahim Yar Khan,2026-12-18 19:00:00+00:00,2026-12-19 19:00:00+00:00,24,199.697113
 Rahim Yar Khan,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,166.54150390625,Unhealthy,pearls-aqi-xgboost,champion-48h,165.0,Unhealthy,1.54150390625,True,0.0,True,2026-12-19 22:00:00+00:00
 Rahim Yar Khan,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,155.9887237548828,Unhealthy,pearls-aqi-xgboost,champion-72h,165.0,Unhealthy,9.011276245117188,True,0.0,True,2026-12-19 22:00:00+00:00
 Rahim Yar Khan,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,189.0437164306641,Unhealthy,pearls-aqi-xgboost,champion-24h,166.0,Unhealthy,23.04371643066409,True,0.0,True,2026-12-19 22:00:00+00:00
-Rahim Yar Khan,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,170.3865966796875,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Rahim Yar Khan,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,189.1284027099609,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Rahim Yar Khan,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,156.8765106201172,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Rahim Yar Khan,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,181.068359375,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Rahim Yar Khan,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,170.3865966796875,Unhealthy,pearls-aqi-xgboost,champion-48h,165.0,Unhealthy,5.3865966796875,True,0.0,True,2026-12-20 06:00:00+00:00
+Rahim Yar Khan,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,189.1284027099609,Unhealthy,pearls-aqi-xgboost,champion-24h,162.0,Unhealthy,27.12840270996091,True,0.0,True,2026-12-20 06:00:00+00:00
+Rahim Yar Khan,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,156.8765106201172,Unhealthy,pearls-aqi-xgboost,champion-72h,162.0,Unhealthy,5.1234893798828125,True,0.0,True,2026-12-20 06:00:00+00:00
+Rahim Yar Khan,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,181.068359375,Unhealthy,pearls-aqi-xgboost,champion-48h,164.0,Unhealthy,17.068359375,True,0.0,True,2026-12-20 06:00:00+00:00
 Rahim Yar Khan,2026-12-17 10:00:00+00:00,2026-12-20 10:00:00+00:00,72,163.5877685546875,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,196.03707885742188,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Rahim Yar Khan,2026-12-18 14:00:00+00:00,2026-12-20 14:00:00+00:00,48,179.6334228515625,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -9720,6 +9741,7 @@ Rahim Yar Khan,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,193.753158
 Rahim Yar Khan,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,173.69625854492188,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Rahim Yar Khan,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,168.56304931640625,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,170.44944763183594,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Rahim Yar Khan,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,199.0957794189453,Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Rahim Yar Khan,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,172.98304748535156,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,166.6753692626953,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Rahim Yar Khan,2026-12-18 14:00:00+00:00,2026-12-21 14:00:00+00:00,72,172.60391235351562,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
@@ -9728,9 +9750,11 @@ Rahim Yar Khan,2026-12-18 19:00:00+00:00,2026-12-21 19:00:00+00:00,72,167.157928
 Rahim Yar Khan,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,158.42515563964844,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Rahim Yar Khan,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,169.5035858154297,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,162.6470947265625,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Rahim Yar Khan,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,167.72561645507812,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Rahim Yar Khan,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,168.2447967529297,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,168.8282470703125,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Rahim Yar Khan,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,166.54827880859375,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Rahim Yar Khan,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,173.05162048339844,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-08-30 08:00:00+00:00,2026-08-31 08:00:00+00:00,24,152.69451904296875,Unhealthy,pearls-aqi-xgboost,champion-24h,153.0,Unhealthy,0.30548095703125,True,0.0,True,2026-09-01 10:00:00+00:00
 Sialkot,2026-08-30 09:00:00+00:00,2026-08-31 09:00:00+00:00,24,146.116943359375,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-24h,152.0,Unhealthy,5.883056640625,False,1.0,True,2026-09-01 10:00:00+00:00
 Sialkot,2026-08-30 08:00:00+00:00,2026-09-01 08:00:00+00:00,48,138.06112670898438,Unhealthy for Sensitive Groups,pearls-aqi-xgboost,champion-48h,134.0,Unhealthy for Sensitive Groups,4.061126708984375,True,0.0,True,2026-09-01 10:00:00+00:00
@@ -10914,10 +10938,10 @@ Sialkot,2026-12-18 19:00:00+00:00,2026-12-19 19:00:00+00:00,24,243.4459533691406
 Sialkot,2026-12-17 21:00:00+00:00,2026-12-19 21:00:00+00:00,48,182.3803253173828,Unhealthy,pearls-aqi-xgboost,champion-48h,200.0,Unhealthy,17.619674682617188,True,0.0,True,2026-12-19 22:00:00+00:00
 Sialkot,2026-12-16 21:00:00+00:00,2026-12-19 21:00:00+00:00,72,204.9688873291016,Very Unhealthy,pearls-aqi-xgboost,champion-72h,200.0,Unhealthy,4.968887329101591,False,1.0,True,2026-12-19 22:00:00+00:00
 Sialkot,2026-12-18 22:00:00+00:00,2026-12-19 22:00:00+00:00,24,263.50848388671875,Very Unhealthy,pearls-aqi-xgboost,champion-24h,199.0,Unhealthy,64.50848388671875,False,1.0,True,2026-12-19 22:00:00+00:00
-Sialkot,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,201.1161346435547,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
-Sialkot,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,264.647705078125,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
-Sialkot,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,209.54196166992188,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Sialkot,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,197.5143280029297,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Sialkot,2026-12-18 00:00:00+00:00,2026-12-20 00:00:00+00:00,48,201.1161346435547,Very Unhealthy,pearls-aqi-xgboost,champion-48h,199.0,Unhealthy,2.1161346435546875,False,1.0,True,2026-12-20 06:00:00+00:00
+Sialkot,2026-12-19 02:00:00+00:00,2026-12-20 02:00:00+00:00,24,264.647705078125,Very Unhealthy,pearls-aqi-xgboost,champion-24h,194.0,Unhealthy,70.647705078125,False,1.0,True,2026-12-20 06:00:00+00:00
+Sialkot,2026-12-17 02:00:00+00:00,2026-12-20 02:00:00+00:00,72,209.54196166992188,Very Unhealthy,pearls-aqi-xgboost,champion-72h,194.0,Unhealthy,15.541961669921877,False,1.0,True,2026-12-20 06:00:00+00:00
+Sialkot,2026-12-18 06:00:00+00:00,2026-12-20 06:00:00+00:00,48,197.5143280029297,Unhealthy,pearls-aqi-xgboost,champion-48h,202.0,Very Unhealthy,4.4856719970703125,False,1.0,True,2026-12-20 06:00:00+00:00
 Sialkot,2026-12-17 10:00:00+00:00,2026-12-20 10:00:00+00:00,72,199.64273071289065,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-12-19 14:00:00+00:00,2026-12-20 14:00:00+00:00,24,242.6034698486328,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Sialkot,2026-12-18 14:00:00+00:00,2026-12-20 14:00:00+00:00,48,194.24571228027344,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
@@ -10925,10 +10949,11 @@ Sialkot,2026-12-17 16:00:00+00:00,2026-12-20 16:00:00+00:00,72,206.7477111816406
 Sialkot,2026-12-19 18:00:00+00:00,2026-12-20 18:00:00+00:00,24,239.17469787597656,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Sialkot,2026-12-18 19:00:00+00:00,2026-12-20 19:00:00+00:00,48,215.7491149902344,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Sialkot,2026-12-17 21:00:00+00:00,2026-12-20 21:00:00+00:00,72,189.9842987060547,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
-Sialkot,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,225.97288513183594,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
+Sialkot,2026-12-19 22:00:00+00:00,2026-12-20 22:00:00+00:00,24,225.972885131836,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Sialkot,2026-12-18 22:00:00+00:00,2026-12-20 22:00:00+00:00,48,230.3988037109375,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Sialkot,2026-12-18 00:00:00+00:00,2026-12-21 00:00:00+00:00,72,201.9595184326172,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-12-19 02:00:00+00:00,2026-12-21 02:00:00+00:00,48,234.3719940185547,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
+Sialkot,2026-12-20 06:00:00+00:00,2026-12-21 06:00:00+00:00,24,248.8624267578125,Very Unhealthy,pearls-aqi-xgboost,champion-24h,,,,,,,
 Sialkot,2026-12-18 06:00:00+00:00,2026-12-21 06:00:00+00:00,72,202.0370941162109,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-12-19 14:00:00+00:00,2026-12-21 14:00:00+00:00,48,218.5806579589844,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Sialkot,2026-12-18 14:00:00+00:00,2026-12-21 14:00:00+00:00,72,195.85987854003903,Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
@@ -10937,6 +10962,8 @@ Sialkot,2026-12-18 19:00:00+00:00,2026-12-21 19:00:00+00:00,72,207.7907104492187
 Sialkot,2026-12-19 22:00:00+00:00,2026-12-21 22:00:00+00:00,48,200.194091796875,Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Sialkot,2026-12-18 22:00:00+00:00,2026-12-21 22:00:00+00:00,72,220.8703155517578,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-12-19 02:00:00+00:00,2026-12-22 02:00:00+00:00,72,226.4050445556641,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Sialkot,2026-12-20 06:00:00+00:00,2026-12-22 06:00:00+00:00,48,229.42213439941406,Very Unhealthy,pearls-aqi-xgboost,champion-48h,,,,,,,
 Sialkot,2026-12-19 14:00:00+00:00,2026-12-22 14:00:00+00:00,72,222.8510589599609,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-12-19 18:00:00+00:00,2026-12-22 18:00:00+00:00,72,214.26437377929688,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
 Sialkot,2026-12-19 22:00:00+00:00,2026-12-22 22:00:00+00:00,72,202.9031982421875,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
+Sialkot,2026-12-20 06:00:00+00:00,2026-12-23 06:00:00+00:00,72,213.302978515625,Very Unhealthy,pearls-aqi-xgboost,champion-72h,,,,,,,
